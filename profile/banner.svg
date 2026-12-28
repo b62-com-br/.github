@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">B62 — Cultura automotiva</title>
+  <desc id="desc">Faixa institucional preta e amarela com silhueta estilizada de um carro e a frase A cultura automotiva conecta a gente.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C0D10"/><stop offset="1" stop-color="#23262C"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFCB05"/><stop offset="1" stop-color="#FFE27B"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <path d="M1110 0h90L1000 300h-90z" fill="#FFCB05" opacity=".12"/>
+  <path d="M1179 0h21v300h-233z" fill="#FFCB05" opacity=".06"/>
+  <path d="M0 291h1200v9H0z" fill="#FFCB05"/>
+  <g fill="none" stroke="#34383F" stroke-width="1"><path d="M650 55h500M650 100h500M650 145h500M650 190h500M650 235h500"/><path d="M730 35l-100 240M830 35l-100 240M930 35l-100 240M1030 35l-100 240M1130 35l-100 240"/></g>
+  <g transform="translate(655 60)" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M19 126L49 110 113 101 172 52 271 52 342 97 402 113 428 143 421 165 386 169M328 169H148M91 169H24L12 151Z" stroke="#2D3037" stroke-width="15"/>
+    <path d="M19 126L49 110 113 101 172 52 271 52 342 97 402 113 428 143 421 165 386 169M328 169H148M91 169H24L12 151Z" stroke="url(#gold)" stroke-width="6"/>
+    <path d="M143 103l43-36h79l55 36H143z" stroke="#E4E7EB" stroke-width="3"/>
+    <path d="M40 125h40m300 0h30M160 142h155" stroke="#E4E7EB" stroke-width="3"/>
+    <circle cx="120" cy="169" r="26" stroke="#FFCB05" stroke-width="5"/><circle cx="120" cy="169" r="10" stroke="#DCE0E3" stroke-width="3"/>
+    <circle cx="357" cy="169" r="26" stroke="#FFCB05" stroke-width="5"/><circle cx="357" cy="169" r="10" stroke="#DCE0E3" stroke-width="3"/>
+    <path d="M0 206h440" stroke="#FFCB05" stroke-width="3" opacity=".35"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="57" fill="#FFCB05" font-size="16" font-weight="700" letter-spacing="5">FEITO NO BRASIL</text>
+    <text x="48" y="170" fill="#F5F5F5" font-size="126" font-weight="900" letter-spacing="-6">B<tspan fill="#FFCB05">62</tspan></text>
+    <text x="54" y="218" fill="#F5F5F5" font-size="29" font-weight="700">A cultura automotiva conecta a gente.</text>
+    <text x="55" y="253" fill="#B3B8C0" font-size="18" letter-spacing="2">COMUNIDADE  /  TECNOLOGIA  /  PAIXÃO POR CARROS</text>
+  </g>
+</svg>
